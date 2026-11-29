@@ -19,6 +19,6 @@ key_trigger {
   action: "brake"
 }
 touch_trigger {
-  input: "touch0"
+  input: TOUCH0
   action: "touch"
 }   
