@@ -20,7 +20,7 @@ jobs:
       - name: Setup Defold (Bob)
         uses: dapetcu21/setup-defold@v3.0.3
         with:
-          version: '1.12.2'   
+          version: '1.12.2'
 
       - name: Generate Keystore + Password Files
         run: |
@@ -48,7 +48,6 @@ jobs:
 
       - name: Check APK
         run: |
-          ls -la dist/android/
           find dist/android -name "*.apk" -o -name "*.aab"
 
       - name: Upload APK
