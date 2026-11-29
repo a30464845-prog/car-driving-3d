@@ -1,0 +1,25 @@
+local function init(self)
+    self.speed = 0
+    self.position = vmath.vector3(0, 0, 0)
+end
+
+local function on_message(self, message_id, message, sender)
+    if message_id == hash("get_position") then
+        msg.post(sender, "response", self.position)
+    elseif message_id == hash("accelerate") then
+        self.speed = 5
+    elseif message_id == hash("stop") then
+        self.speed = 0
+    end
+end
+
+local function update(self, dt)
+    self.position.z = self.position.z + self.speed * dt
+    go.set_position(self.position, go.get())
+end
+
+return {
+    init = init,
+    update = update,
+    on_message = on_message
+}   
