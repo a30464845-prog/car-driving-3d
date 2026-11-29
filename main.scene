@@ -1,0 +1,19 @@
+entity:
+  id: car
+  components:
+    - component: /car.script
+      id: controller
+    - component: /car.model3d
+      id: model
+
+entity:
+  id: road
+  components:
+    - component: /road.model3d
+      id: model
+
+entity:
+  id: ground
+  components:
+    - component: /ground.model3d
+      id: model   
