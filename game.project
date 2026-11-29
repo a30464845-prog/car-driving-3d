@@ -1,11 +1,6 @@
 [project]
-title=Car Driving 3D
-version=1.0.0
+title = Car Driving 3D
+version = 1.0.0
 
 [bootstrap]
-main=main
-
-[display]
-width=1280
-height=720
-vsync=1   
+main_collection = /logic/main.collectionc   
