@@ -6,7 +6,7 @@ embedded_instances {
   "  id: \"model\"\n"
   "  type: \"model\"\n"
   "  data: \"mesh: \\\"/builtins/assets/meshes/cube.gltf\\\"\\n"
-  "material: \\\"/builtins/materials/model.material\\\"\\n"
+  "material: \\\"/builtins/materials/model_nolight.material\\\"\\n"
   "skeleton: \\\"\\\"\\n"
   "animations: \\\"\\\"\\n"
   "default_animation: \\\"\\\"\\n"
@@ -75,49 +75,6 @@ embedded_instances {
     y: 0.0
     z: 0.0
     w: 1.0
-  }
-  scale3 {
-    x: 1.0
-    y: 1.0
-    z: 1.0
-  }
-}
-embedded_instances {
-  id: "light"
-  data: "embedded_components {\n"
-  "  id: \"light\"\n"
-  "  type: \"light\"\n"
-  "  data: \"color: {\\n"
-  "    x: 1.0\\n"
-  "    y: 1.0\\n"
-  "    z: 1.0\\n"
-  "  }\\n"
-  "intensity: 1.0\\n"
-  "type: LIGHT_DIRECTIONAL\\n"
-  "\"\n"
-  "  position {\n"
-  "    x: 0.0\n"
-  "    y: 0.0\n"
-  "    z: 0.0\n"
-  "  }\n"
-  "  rotation {\n"
-  "    x: 0.0\n"
-  "    y: 0.0\n"
-  "    z: 0.0\n"
-  "    w: 1.0\n"
-  "  }\n"
-  "}\n"
-  ""
-  position {
-    x: 0.0
-    y: 5.0
-    z: 0.0
-  }
-  rotation {
-    x: 0.7071
-    y: 0.0
-    z: 0.0
-    w: 0.7071
   }
   scale3 {
     x: 1.0
