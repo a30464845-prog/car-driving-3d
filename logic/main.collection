@@ -1,0 +1,5 @@
+entity:
+  id: main
+  components:
+    - component: /main.lua
+      id: main   
