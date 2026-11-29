@@ -36,15 +36,20 @@ jobs:
           java -jar $BOB \
             --platform armv7-android \
             --variant debug \
-            --bundle-output ./build/android \
+            --bundle-output ./dist/android \
             --keystore=./debug.keystore \
-            --keystore-alias=androiddebugkey \
+            -keystore-alias=androiddebugkey \
             --keystore-pass=android \
             --bundle-format=apk \
             --archive resolve build bundle
+
+      - name: Check APK
+        run: |
+          ls -la dist/android/
+          find dist/android -name "*.apk"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: car-driving-3d-apk
-          path: build/android/**/*.apk   
+          path: dist/android/**/*.apk   
