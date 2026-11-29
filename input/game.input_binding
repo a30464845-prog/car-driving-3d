@@ -1,21 +1,23 @@
-name: "game"
-bindings {
-  input: "touch0"
-  action: "touch"
-}
-bindings {
-  input: "key_w"
+key_trigger {
+  input: KEY_W
   action: "up"
 }
-bindings {
-  input: "key_s"
+key_trigger {
+  input: KEY_S
   action: "down"
 }
-bindings {
-  input: "key_a"
+key_trigger {
+  input: KEY_A
   action: "left"
 }
-bindings {
-  input: "key_d"
+key_trigger {
+  input: KEY_D
   action: "right"
+}
+key_trigger {
+  input: KEY_SPACE
+  action: "brake"
+}
+touch_trigger {
+  action: "touch"
 }   
