@@ -22,7 +22,7 @@ jobs:
         with:
           version: '1.9.13'
 
-      - name: Generate Keystore
+      - name: Generate Keystore + Password Files
         run: |
           keytool -genkeypair -v \
             -keystore debug.keystore \
@@ -30,6 +30,8 @@ jobs:
             -keyalg RSA -keysize 2048 -validity 10000 \
             -storepass android -keypass android \
             -dname "CN=Android Debug,O=Android,C=US"
+          echo -n "android" > keystore_pass
+          echo -n "android" > key_pass
 
       - name: Build APK
         run: |
@@ -39,14 +41,15 @@ jobs:
             --bundle-output ./dist/android \
             --keystore=./debug.keystore \
             --keystore-alias=androiddebugkey \
-            --keystore-pass=android \
+            --keystore-pass=./keystore_pass \
+            --key-pass=./key_pass \
             --bundle-format=apk \
             --archive resolve build bundle
 
       - name: Check APK
         run: |
           ls -la dist/android/
-          find dist/android -name "*.apk"
+          find dist/android -name "*.apk" -o -name "*.aab"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
