@@ -1,0 +1,21 @@
+name: "game"
+bindings {
+  input: "touch0"
+  action: "touch"
+}
+bindings {
+  input: "key_w"
+  action: "up"
+}
+bindings {
+  input: "key_s"
+  action: "down"
+}
+bindings {
+  input: "key_a"
+  action: "left"
+}
+bindings {
+  input: "key_d"
+  action: "right"
+}   
