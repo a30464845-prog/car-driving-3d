@@ -38,7 +38,7 @@ jobs:
             --variant debug \
             --bundle-output ./dist/android \
             --keystore=./debug.keystore \
-            -keystore-alias=androiddebugkey \
+            --keystore-alias=androiddebugkey \
             --keystore-pass=android \
             --bundle-format=apk \
             --archive resolve build bundle
